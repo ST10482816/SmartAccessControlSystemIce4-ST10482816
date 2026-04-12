@@ -18,4 +18,15 @@ public class User {
         this.createdTimestamp = LocalDateTime.now();
     }
     
+    
+    //Getters
+    public String getUsername(){
+        return username;
+    }
+    public String getPin(){
+        return pin;
+    }
+    public int getRole(){
+        return role;
+    }
 }
